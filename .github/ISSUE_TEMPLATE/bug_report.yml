@@ -1,0 +1,74 @@
+name: 🐛 Bug report
+description: Something in the game is broken, crashing, or behaving wrong
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting — the more detail you give, the faster it gets fixed.
+        Please [search existing issues](../../issues?q=is%3Aissue) first in case it's already known.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      description: Where were you playing?
+      options:
+        - Web (browser)
+        - Windows
+        - macOS
+        - Linux
+        - iOS
+        - Android
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Game version
+      description: Shown on the main menu.
+      placeholder: "1.3.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: map
+    attributes:
+      label: Which map?
+      options:
+        - The Foundry
+        - The Quarry
+        - Both / not map-specific
+        - Not sure
+    validations:
+      required: false
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What went wrong, and what did you expect to happen instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: If you can make it happen again, how?
+      placeholder: |
+        1. Start a run on The Quarry (Normal)
+        2. Build ...
+        3. Around wave 12 ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else
+      description: Drag images straight into this box.
+    validations:
+      required: false

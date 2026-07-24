@@ -1,0 +1,41 @@
+name: 💡 Feature request / idea
+description: Suggest something new, or a change to how the game plays
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are very welcome. Please [check existing ideas](../../issues?q=is%3Aissue+label%3Aenhancement) first —
+        a 👍 on one that already exists helps me prioritise it.
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's the idea?
+      description: Describe the tower, enemy, map, mode, or change you have in mind.
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would this make the game better?
+      description: What problem does it solve, or what would it add to a run?
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: What part of the game?
+      options:
+        - Towers / upgrades
+        - Enemies / waves
+        - Maps / terrain
+        - UI / controls
+        - Audio
+        - Progression / difficulty
+        - Something else
+    validations:
+      required: false

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 📧 Email me directly
+    url: mailto:griddefense@dporkov.tech
+    about: Prefer email, or need to send something private? Reach me here.
+  - name: 🎮 Play Grid Defense (itch.io)
+    url: https://borntoeatt.itch.io/grid-defense
+    about: Browser demo, downloads, and the community board.
+  - name: 🌐 Game site & changelog
+    url: https://grid-defense.dporkov.tech
+    about: See what changed in each version.
